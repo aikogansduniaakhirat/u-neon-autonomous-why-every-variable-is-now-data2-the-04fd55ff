@@ -1,0 +1,11 @@
+{
+  "name": "u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: why every variable is now data2.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
